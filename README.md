@@ -244,4 +244,13 @@ Gagal:
 
 Koleksi mencakup: cek server, CRUD sepatu, semua query parameter, stok masuk dan keluar, riwayat transaksi, serta kasus error (400 dan 404).
 
-Bukti pengujian: [tambahkan tangkapan layar hasil Run collection di sini].
+## Dokumentasi Pengujian API
+
+### 1. Struktur Postman
+![Struktur Postman](docs/struktur%20postman.png)
+
+### 2. Tambah Sepatu
+![Tambah Sepatu](docs/tambah%20sepatu.png)
+
+### 3. Ubah Harga
+![Ubah Harga](docs/ubah%20harga.png)
