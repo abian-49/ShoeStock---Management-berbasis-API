@@ -1,0 +1,10 @@
+# Dependencies
+node_modules/
+
+# Environment variables (berisi data rahasia, jangan di-push)
+.env
+
+# Log dan file sistem
+*.log
+.DS_Store
+Thumbs.db

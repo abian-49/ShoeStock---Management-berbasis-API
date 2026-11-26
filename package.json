@@ -1,0 +1,24 @@
+{
+  "name": "tsc-shoes-stock-api",
+  "version": "1.0.0",
+  "description": "REST API manajemen stok sepatu menggunakan Node.js, ExpressJS, dan MongoDB",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "seed": "node scripts/seed.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^5.1.0",
+    "mongoose": "^8.9.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  },
+  "license": "ISC"
+}
